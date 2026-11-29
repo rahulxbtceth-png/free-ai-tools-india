@@ -2,7 +2,7 @@
 
 A hand-checked list of **247 AI tools with a real free plan**, with free limits and paid prices in ₹ where the maker shows them. Every free plan and price is checked on the tool's own site.
 
-Updated automatically every day from [Block4Roots](https://block4roots.com), a beginner-first AI tool finder. Last update: **28 Nov 2026**.
+Updated automatically every day from [Block4Roots](https://block4roots.com), a beginner-first AI tool finder. Last update: **29 Nov 2026**.
 
 - Not sure which one to pick? Tell [Block4Roots](https://block4roots.com) the job ("make a thumbnail", "summarise my notes") and get the top 3 tools for it.
 - Hindi users: see [AI tools in Hindi](https://block4roots.com/ai-tools-in-hindi).
@@ -85,7 +85,7 @@ Top 3 picks for this job: [https://block4roots.com/best-ai-tools/research](https
 | [Elicit](https://block4roots.com/tools/elicit) | Finds and summarises academic papers. | 2 automated reports/month | from $75 |
 | [Gemini Notebook (NotebookLM)](https://block4roots.com/tools/notebooklm) 🇮🇳 | Upload PDFs and notes, then ask questions or get audio summaries. | 100 notebooks; 50 sources each; 50 chats/day | from ₹399 |
 | [Genspark](https://block4roots.com/tools/genspark) | An AI workspace that researches a topic for you and turns it into slides, sheets or documents. | 100 credits a day up to a lifetime allowance (size not published); 1 GB storage | from $24.99 |
-| [InsightRaider Product Machine](https://block4roots.com/tools/insightraiderproductmachine) | Compare prices and public activity for digital products on Gumroad, Whop, and Skool with a free card and companion AI assistant skill. | Yes | free / see site |
+| [InsightRaider Product Machine](https://block4roots.com/tools/insightraiderproductmachine) | Compare prices and public activity for digital products on Gumroad, Whop, and Skool with a free card and companion AI assistant skill. | Yes | from $49 |
 | [Liner](https://block4roots.com/tools/liner) | AI search tool that answers research questions and shows the sources behind each answer. | Unlimited Advanced Search; 1 file upload a day (up to 25MB); answers with ads | from $14.99 |
 | [MeetNewAI](https://block4roots.com/tools/meetnewai) | Free bilingual directory of AI tools, browser-playable AI games, and MCP servers organized by the job you need done. | Yes | free / see site |
 | [ORBIT Research](https://block4roots.com/tools/orbit-research) | Format research papers to any journal template, find the right journal, discover literature, check references and turn papers into slides. | 5 credits a month plus 10 searches in each free tool. No card needed. | from ₹799 |
@@ -160,7 +160,7 @@ Top 3 picks for this job: [https://block4roots.com/best-ai-tools/image](https://
 | [Leonardo AI](https://block4roots.com/tools/leonardo) | Image generator with many styles and game-art tools. | 150 fast tokens/day | from $12 |
 | [Local AI Image](https://block4roots.com/tools/localaiimage) | An open-source offline AI image generator for Mac and Windows with local Z-Image-Turbo and FLUX.2 klein generation and editing. | Yes | free / see site |
 | [LoraAI](https://block4roots.com/tools/loraai) | AI image generation, LoRA discovery and custom training for consistent characters and products. | Free signup credits | from $24.9 |
-| [MakeMyBookCover](https://block4roots.com/tools/makemybookcover) | MakeMyBookCover turns a title, genre, and story brief into a KDP ebook cover and paperback wrap. | Yes | free / see site |
+| [MakeMyBookCover](https://block4roots.com/tools/makemybookcover) | MakeMyBookCover turns a title, genre, and story brief into a KDP ebook cover and paperback wrap. | 3 AI generations, valid 7 days; watermarked 1080px previews | free / see site |
 | [Nano Banana](https://block4roots.com/tools/nanobanana) | Use Nano Banana 2 online for headshots, product photos and image edits | Yes | free / see site |
 | [nanobanana0](https://block4roots.com/tools/nanobanana0) | AI image generation and editing with Nano Banana 2.1 and 40+ models | Yes | from $17.99 |
 | [Photo to Skin](https://block4roots.com/tools/phototoskin) | Photo to Skin turns a photo or English text description into a downloadable 64x64 Minecraft skin PNG with 3D preview and a pixel editor. | Yes | free / see site |
@@ -212,7 +212,7 @@ Top 3 picks for this job: [https://block4roots.com/best-ai-tools/video](https://
 | [KineMaster](https://block4roots.com/tools/kinemaster) 🇮🇳 | A phone video editor with layers, AI auto captions, AI voice and an AI object remover. | Free app with ads; exports have a KineMaster watermark; some premium assets locked | from $7.99 |
 | [Kling AI](https://block4roots.com/tools/kling) | Text and image to video with smooth motion. | 66 credits/day, expire in 24 hours | from $8.8 |
 | [LipSyncTool](https://block4roots.com/tools/lipsynctool) | AI lip sync video generator for photos and videos. Add audio or text, create natural mouth movements, preview your result, and download you… | Limited daily trial; video and audio up to 10 s each | free / see site |
-| [ListingVideo](https://block4roots.com/tools/listingvideo) | ListingVideo turns one set of listing photos into six editable vertical Reels. | Yes | from $69 |
+| [ListingVideo](https://block4roots.com/tools/listingvideo) | ListingVideo turns one set of listing photos into six editable vertical Reels. | 1 listing (6 Reels) from up to 20 photos; 2 edits in 7 days | from $69 |
 | [Luma Dream Machine](https://block4roots.com/tools/luma) | AI creative agent for images, videos, and marketing assets. | Yes | from $30 |
 | [LyricVideoGen Web Portrait Lab](https://block4roots.com/tools/lyricvideogenwebportraitlab) | Produce teasers for 9:16 platforms | Yes | free / see site |
 | [Melies AI](https://block4roots.com/tools/meliesai) | Turn a prompt or photo into cinematic video with sound | Yes | free / see site |
