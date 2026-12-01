@@ -2,7 +2,7 @@
 
 A hand-checked list of **262 AI tools with a real free plan**, with free limits and paid prices in ₹ where the maker shows them. Every free plan and price is checked on the tool's own site.
 
-Updated automatically every day from [Block4Roots](https://block4roots.com), a beginner-first AI tool finder. Last update: **30 Nov 2026**.
+Updated automatically every day from [Block4Roots](https://block4roots.com), a beginner-first AI tool finder. Last update: **02 Dec 2026**.
 
 - Not sure which one to pick? Tell [Block4Roots](https://block4roots.com) the job ("make a thumbnail", "summarise my notes") and get the top 3 tools for it.
 - Hindi users: see [AI tools in Hindi](https://block4roots.com/ai-tools-in-hindi).
@@ -61,7 +61,7 @@ Top 3 picks for this job: [https://block4roots.com/best-ai-tools/write](https://
 | [LanguageTool](https://block4roots.com/tools/languagetool) | Checks grammar, spelling and style as you type, in your browser, Word and Google Docs. | Free grammar and spelling checks | from ₹999 |
 | [Lumi](https://block4roots.com/tools/lumi) | Draft and review Shopify image alt text, product descriptions and SEO metadata. | Yes | free / see site |
 | [Lyrics Maker](https://block4roots.com/tools/lyricsmaker) | Lyrics Maker is a free AI lyrics generator that turns any idea into song lyrics for rap, pop, country, R&B, rock, and more. No sign-up requ… | Yes | free / see site |
-| [NovelToScreenplay](https://block4roots.com/tools/noveltoscreenplay) | Turn your novel, book, or short story into a professionally formatted screenplay draft. Export DOCX, FDX, or Fountain. | Yes | free / see site |
+| [NovelToScreenplay](https://block4roots.com/tools/noveltoscreenplay) | Turn your novel, book, or short story into a professionally formatted screenplay draft. Export DOCX, FDX, or Fountain. | Opening preview only; remaining chapters need a paid plan | free / see site |
 | [OCR4You](https://block4roots.com/tools/ocr4you) 🇮🇳 | Free online OCR - convert image, screenshot and PDF to text in seconds, 50+ languages, no signup | Yes | free / see site |
 | [OneKDP](https://block4roots.com/tools/onekdp) | Create editable book interiors and print-wrap covers for Amazon KDP, with free calculators and manual editing; AI generation uses paid cred… | Yes | free / see site |
 | [Paperpal](https://block4roots.com/tools/paperpal) | Academic writing helper from India's Cactus: grammar, rewriting and checks for essays and research papers. | 200 language suggestions/mo; 5 AI uses/day | from $25 |
@@ -91,7 +91,7 @@ Top 3 picks for this job: [https://block4roots.com/best-ai-tools/research](https
 | [Liner](https://block4roots.com/tools/liner) | AI search tool that answers research questions and shows the sources behind each answer. | Unlimited Advanced Search; 1 file upload a day (up to 25MB); answers with ads | from $14.99 |
 | [MeetNewAI](https://block4roots.com/tools/meetnewai) | Free bilingual directory of AI tools, browser-playable AI games, and MCP servers organized by the job you need done. | Yes | free / see site |
 | [ORBIT Research](https://block4roots.com/tools/orbit-research) | Format research papers to any journal template, find the right journal, discover literature, check references and turn papers into slides. | 5 credits a month plus 10 searches in each free tool. No card needed. | from ₹799 |
-| [Orkas](https://block4roots.com/tools/orkas) | Turn a research question and sources into a cited report with DeepResearcher in Orkas, an open-source desktop workspace for macOS and Windo… | Yes | free / see site |
+| [Orkas](https://block4roots.com/tools/orkas) | Turn a research question and sources into a cited report with DeepResearcher in Orkas, an open-source desktop workspace for macOS and Windo… | 500 one-time credits for managed models; 5 shared projects, 100 MB cloud storage | free / see site |
 | [Perplexity](https://block4roots.com/tools/perplexity) 🇮🇳 | Answer engine that cites its sources for every claim. | 3 Pro Searches/day; 1 Deep Research/month | from $20 |
 | [PixelSniff](https://block4roots.com/tools/pixelsniff) | PixelSniff checks if a photo was made by AI. Upload a JPG, PNG, WebP or HEIC and get a 0–100% AI likelihood score from multiple detection e… | Yes | free / see site |
 | [Prompt Set Generator](https://block4roots.com/tools/promptsetgenerator) | Turns a site or category into up to 48 buyer prompts by buying stage, with Google search demand and 12-month trend for each. Edit, then exp… | Yes | free / see site |
@@ -122,7 +122,7 @@ Top 3 picks for this job: [https://block4roots.com/best-ai-tools/learn](https://
 | [Lesson Dino](https://block4roots.com/tools/lessondino) | AI lesson plans, slides and worksheets, with sources | 10 free lessons | free / see site |
 | [ModuMath](https://block4roots.com/tools/modumath) | Our Korean team built ModuMath to explain a maths problem step by step and give you a similar one to try. Generating either uses one sign-u… | Yes | free / see site |
 | [PadhAI](https://block4roots.com/tools/padhai) | UPSC preparation app with AI answer checking, an AI tutor, daily current affairs and quiz battles. | Free and unlimited: Daily News (current affairs) and Duel quiz battles; everything else needs Pro | from ₹349 |
-| [Passumi](https://block4roots.com/tools/passumi) | Timed practice for CBLE, clinical research certifications and CSCA, with the first 25% of every paper free. | Yes | free / see site |
+| [Passumi](https://block4roots.com/tools/passumi) | Timed practice for CBLE, clinical research certifications and CSCA, with the first 25% of every paper free. | First 25% of each paper free (e.g. 20 of 80 CBLE questions) | free / see site |
 | [Photomath](https://block4roots.com/tools/photomath) 🇮🇳 | Scan a maths problem with your camera and see step-by-step solutions. Owned by Google. | Basic step-by-step solutions free | from $9.99 |
 | [PrepAiro](https://block4roots.com/tools/prepairo) 🇮🇳 | UPSC preparation app with an AI voice mentor, daily MCQs, current affairs and AI Mains answer checking, for Hindi and English medium. | 50 MCQs a day, basic progress tracking, daily current affairs; limited free AI Voice Mentor chats (per Play listing); M… | from ₹999 |
 | [Quizlet](https://block4roots.com/tools/quizlet) | Flashcards and practice tests with AI study help. | Learn limited per set; one practice test per set | from $7.99 |
@@ -168,7 +168,7 @@ Top 3 picks for this job: [https://block4roots.com/best-ai-tools/image](https://
 | [MakeMyBookCover](https://block4roots.com/tools/makemybookcover) | MakeMyBookCover turns a title, genre, and story brief into a KDP ebook cover and paperback wrap. | 3 AI generations, valid 7 days; watermarked 1080px previews | free / see site |
 | [Nano Banana](https://block4roots.com/tools/nanobanana) | Use Nano Banana 2 online for headshots, product photos and image edits | Yes | free / see site |
 | [nanobanana0](https://block4roots.com/tools/nanobanana0) | AI image generation and editing with Nano Banana 2.1 and 40+ models | Yes | from $17.99 |
-| [Photo to Skin](https://block4roots.com/tools/phototoskin) | Photo to Skin turns a photo or English text description into a downloadable 64x64 Minecraft skin PNG with 3D preview and a pixel editor. | Yes | free / see site |
+| [Photo to Skin](https://block4roots.com/tools/phototoskin) | Photo to Skin turns a photo or English text description into a downloadable 64x64 Minecraft skin PNG with 3D preview and a pixel editor. | 1 welcome credit, new users only | from $8 |
 | [Photo to Sticker](https://block4roots.com/tools/phototosticker) | Turn a photo into a free instant sticker, then create a 16-expression AI sticker pack for WhatsApp, Telegram and Discord. | 3 free AI uses per account; free instant PNG sticker | free / see site |
 | [Photocard.ai](https://block4roots.com/tools/photocardai) | Turn your photo into a K-pop style photocard with templates and a free layout preview. | Yes | from $9.99 |
 | [Photoroom](https://block4roots.com/tools/photoroom) | Removes backgrounds and makes clean product photos from your phone pictures. | Free exports are watermarked | from $7.5 |
@@ -225,7 +225,7 @@ Top 3 picks for this job: [https://block4roots.com/best-ai-tools/video](https://
 | [Lyriclip](https://block4roots.com/tools/lyriclip) | AI lyric videos for independent artists: free preview, $29 per song. | 12-15 s preview; up to 3 free versions per song | free / see site |
 | [LyricVideoGen Web Portrait Lab](https://block4roots.com/tools/lyricvideogenwebportraitlab) | Produce teasers for 9:16 platforms | Yes | free / see site |
 | [Melies AI](https://block4roots.com/tools/meliesai) | Turn a prompt or photo into cinematic video with sound | Yes | free / see site |
-| [Pellucida](https://block4roots.com/tools/pellucida) | Turn SOPs and expert briefs into storyboarded training videos. | Yes | free / see site |
+| [Pellucida](https://block4roots.com/tools/pellucida) | Turn SOPs and expert briefs into storyboarded training videos. | Yes | from $20 |
 | [Pika](https://block4roots.com/tools/pika) | AI platform for video, image, and sound creation with creative apps. | 80 monthly video credits | from $10 |
 | [Pixelrope](https://block4roots.com/tools/pixelrope) | Make AI videos and images with Seedance 2.5, Kling 4, Wan 3.0, Nano Banana Pro and more from one credit balance. | 15 credits on sign-up | from $19.99 |
 | [PixVerse](https://block4roots.com/tools/pixverse) | Turns a text prompt or a photo into a short AI video clip with motion and effects. | 60 credits on joining + 30 credits a day (reset 00:00 UTC, unused credits expire); watermark-free output starts on Stan… | from $10 |
@@ -295,7 +295,7 @@ Top 3 picks for this job: [https://block4roots.com/best-ai-tools/design](https:/
 | [ManualFig](https://block4roots.com/tools/manualfig) | Turn product photos into manual-ready instruction figures. | 10 signup credits + 10 credits daily | free / see site |
 | [Microsoft Designer](https://block4roots.com/tools/microsoft-designer) | Makes posters, social posts, invites and AI images from a short description. | Limited AI credits each month on free | free / see site |
 | [Napkin AI](https://block4roots.com/tools/napkin) | Turns text into diagrams and infographics. | 500 AI credits/week; watermarked free visuals | from $9 |
-| [PatentFig AI](https://block4roots.com/tools/patentfigai) | AI-native patent drawings, ready for filing. | Yes | free / see site |
+| [PatentFig AI](https://block4roots.com/tools/patentfigai) | AI-native patent drawings, ready for filing. | 20 signup credits + 10 credits/day | from $20 |
 | [SciDraw AI](https://block4roots.com/tools/scidrawai) | AI scientific figure & illustration maker for research and teaching. | Yes | free / see site |
 
 ## Grow on social
