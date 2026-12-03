@@ -1,8 +1,8 @@
 # Free AI tools for Indians (2026)
 
-A hand-checked list of **262 AI tools with a real free plan**, with free limits and paid prices in ₹ where the maker shows them. Every free plan and price is checked on the tool's own site.
+A hand-checked list of **263 AI tools with a real free plan**, with free limits and paid prices in ₹ where the maker shows them. Every free plan and price is checked on the tool's own site.
 
-Updated automatically every day from [Block4Roots](https://block4roots.com), a beginner-first AI tool finder. Last update: **02 Dec 2026**.
+Updated automatically every day from [Block4Roots](https://block4roots.com), a beginner-first AI tool finder. Last update: **03 Dec 2026**.
 
 - Not sure which one to pick? Tell [Block4Roots](https://block4roots.com) the job ("make a thumbnail", "summarise my notes") and get the top 3 tools for it.
 - Hindi users: see [AI tools in Hindi](https://block4roots.com/ai-tools-in-hindi).
@@ -13,7 +13,7 @@ Legend: 🇮🇳 = works in Hindi. Prices change often, so always confirm on the
 ## Contents
 
 - [Ask AI and chat](#ask-ai-and-chat) (14)
-- [Write and edit](#write-and-edit) (20)
+- [Write and edit](#write-and-edit) (21)
 - [Research and summarise](#research-and-summarise) (22)
 - [Learn and exam prep](#learn-and-exam-prep) (22)
 - [Make images](#make-images) (47)
@@ -22,8 +22,8 @@ Legend: 🇮🇳 = works in Hindi. Prices change often, so always confirm on the
 - [Design and slides](#design-and-slides) (13)
 - [Grow on social](#grow-on-social) (8)
 - [Notes and productivity](#notes-and-productivity) (17)
-- [Automate work](#automate-work) (8)
-- [Code](#code) (12)
+- [Automate work](#automate-work) (9)
+- [Code](#code) (11)
 
 ## Ask AI and chat
 
@@ -40,7 +40,7 @@ Top 3 picks for this job: [https://block4roots.com/best-ai-tools/chat](https://b
 | [Meta AI](https://block4roots.com/tools/metaai) 🇮🇳 | Assistant inside WhatsApp, Instagram and Facebook. | Image/video generation limits; figures not published | free / see site |
 | [Microsoft Copilot](https://block4roots.com/tools/copilot) 🇮🇳 | Free chat assistant built into Windows, Edge and Office. | Limited; subject to available capacity; no fixed quota published | from ₹689 |
 | [Qwen Chat](https://block4roots.com/tools/qwen-chat) 🇮🇳 | Free AI chat from Alibaba's Qwen team: ask questions, read files and images, make pictures. | Yes | free / see site |
-| [Secure AI](https://block4roots.com/tools/secureai) | On-device iPhone/iPad AI chat and document help. Free with ads, limits and Pro. Submitted by developer Nelson Lai's authorized assistant. | Yes | free / see site |
+| [Secure AI](https://block4roots.com/tools/secureai) | On-device iPhone/iPad AI chat and document help. Free with ads, limits and Pro. Submitted by developer Nelson Lai's authorized assistant. | Daily allowance of documents and photos; ads | free / see site |
 | [Soulframe guide](https://block4roots.com/tools/soulframeguide) | Soulframe builds, Pacts and step-by-step guides — get the answer, get back to playing. | Yes | free / see site |
 | [Telo](https://block4roots.com/tools/telo) | Ask Codex or Claude Desktop about Apple Health sleep, HRV, workouts and readiness synced to Telo. | Yes | free / see site |
 | [Tideris / 潮汐之眼](https://block4roots.com/tools/tideris) | Free BaZi, Liu Yao, Qi Men, and daily fortune in plain English | Yes | free / see site |
@@ -68,6 +68,7 @@ Top 3 picks for this job: [https://block4roots.com/best-ai-tools/write](https://
 | [Pitchly](https://block4roots.com/tools/pitchly) | AI companion for Australian job searches: shape resumes and cover letters, practise interviews and track applications. Free plan; user-revi… | Yes | free / see site |
 | [ProWritingAid](https://block4roots.com/tools/prowritingaid) | Checks your grammar, style and readability and suggests clearer ways to write sentences. | 500 words at a time; 2 runs per report per day; 10 rephrases/day | from $30 |
 | [QuillBot](https://block4roots.com/tools/quillbot) | AI writing suite: paraphraser, grammar checker, chat, and design tools. | 125-word paraphrase; 1,200-word summaries | from $19.95 |
+| [ResumeGyani](https://block4roots.com/tools/resumegyani) | AI resume builder for Indian jobs: 49 ATS-friendly templates, an ATS score out of 100 and AI help rewriting your bullets. | Free editor, live preview, 3 AI suggestions and 1 ATS check; paid to download a watermark-free PDF | from ₹399 |
 | [Rytr](https://block4roots.com/tools/rytr) 🇮🇳 | Relationship assistant that tracks clients and drafts follow-up messages and posts. | 10,000 characters a month | from $9 |
 | [SciVolume](https://block4roots.com/tools/scivolume) | Drafts outlines and chapters from a title, verifies citations against source text, and exports publisher-oriented manuscripts. | Yes | free / see site |
 | [Username Generator](https://block4roots.com/tools/usernamegenerator) | AI-powered username ideas for social and gaming profiles, with platform-aware length and character rules. | Yes | free / see site |
@@ -94,7 +95,7 @@ Top 3 picks for this job: [https://block4roots.com/best-ai-tools/research](https
 | [Orkas](https://block4roots.com/tools/orkas) | Turn a research question and sources into a cited report with DeepResearcher in Orkas, an open-source desktop workspace for macOS and Windo… | 500 one-time credits for managed models; 5 shared projects, 100 MB cloud storage | free / see site |
 | [Perplexity](https://block4roots.com/tools/perplexity) 🇮🇳 | Answer engine that cites its sources for every claim. | 3 Pro Searches/day; 1 Deep Research/month | from $20 |
 | [PixelSniff](https://block4roots.com/tools/pixelsniff) | PixelSniff checks if a photo was made by AI. Upload a JPG, PNG, WebP or HEIC and get a 0–100% AI likelihood score from multiple detection e… | Yes | free / see site |
-| [Prompt Set Generator](https://block4roots.com/tools/promptsetgenerator) | Turns a site or category into up to 48 buyer prompts by buying stage, with Google search demand and 12-month trend for each. Edit, then exp… | Yes | free / see site |
+| [Prompt Set Generator](https://block4roots.com/tools/promptsetgenerator) | Turns a site or category into up to 48 buyer prompts by buying stage, with Google search demand and 12-month trend for each. Edit, then exp… | 5 sets a day | free / see site |
 | [ResearchRabbit](https://block4roots.com/tools/researchrabbit) | Start from a few research papers and it finds related papers and shows how they connect on a map. | Unlimited searches across 310+ million articles; unlimited library and collections; up to 50 seed articles | from $10 |
 | [ScholarMuse](https://block4roots.com/tools/scholarmuse) | Real papers, reference checks, research data and scientific figures for your AI agent via one MCP connection. | Yes | free / see site |
 | [SciSpace](https://block4roots.com/tools/scispace) 🇮🇳 | Finds research papers and explains them in simple words. You can chat with any paper or PDF. | Free Basic plan with limited daily use | from ₹1,200 |
@@ -170,7 +171,7 @@ Top 3 picks for this job: [https://block4roots.com/best-ai-tools/image](https://
 | [nanobanana0](https://block4roots.com/tools/nanobanana0) | AI image generation and editing with Nano Banana 2.1 and 40+ models | Yes | from $17.99 |
 | [Photo to Skin](https://block4roots.com/tools/phototoskin) | Photo to Skin turns a photo or English text description into a downloadable 64x64 Minecraft skin PNG with 3D preview and a pixel editor. | 1 welcome credit, new users only | from $8 |
 | [Photo to Sticker](https://block4roots.com/tools/phototosticker) | Turn a photo into a free instant sticker, then create a 16-expression AI sticker pack for WhatsApp, Telegram and Discord. | 3 free AI uses per account; free instant PNG sticker | free / see site |
-| [Photocard.ai](https://block4roots.com/tools/photocardai) | Turn your photo into a K-pop style photocard with templates and a free layout preview. | Yes | from $9.99 |
+| [Photocard.ai](https://block4roots.com/tools/photocardai) | Turn your photo into a K-pop style photocard with templates and a free layout preview. | 2 free previews as guest; 3 more when signed in | from $9.99 |
 | [Photoroom](https://block4roots.com/tools/photoroom) | Removes backgrounds and makes clean product photos from your phone pictures. | Free exports are watermarked | from $7.5 |
 | [PicOnTap](https://block4roots.com/tools/picontap) | Free AI photo editor in the browser: describe an edit in a text prompt to remove objects, change backgrounds or restore old photos. No sign… | 2 free credits/day (about one edit) | free / see site |
 | [Picsart](https://block4roots.com/tools/picsart) | Photo and video editor app with AI effects, background removal and ready templates. | Free app with basic editing; more AI tools need Pro | from ₹1,439 |
@@ -266,7 +267,7 @@ Top 3 picks for this job: [https://block4roots.com/best-ai-tools/audio](https://
 | [Local AI Audio](https://block4roots.com/tools/local-ai-audio) | Open-source offline transcription, SRT subtitles, text-to-speech and voice cloning for Mac and Windows. | Unlimited; offline, no credits | free / see site |
 | [MakeBeat](https://block4roots.com/tools/makebeat) | Free online AI beat maker | Yes | free / see site |
 | [Murf](https://block4roots.com/tools/murf) 🇮🇳 | Text-to-speech and AI voice agents for businesses. | 10 min voice; no downloads | from $29 |
-| [Remove Background Noise](https://block4roots.com/tools/removebackgroundnoise) | AI noise reduction for audio and video. Preview 30 seconds free, then pay once to clean the full recording and download a clear WAV or MP4. | Yes | free / see site |
+| [Remove Background Noise](https://block4roots.com/tools/removebackgroundnoise) | AI noise reduction for audio and video. Preview 30 seconds free, then pay once to clean the full recording and download a clear WAV or MP4. | 30-sec preview; 1/day without sign-in, 3 when signed in | free / see site |
 | [Sarvam AI](https://block4roots.com/tools/sarvam) 🇮🇳 | Indian AI for speech, voice and translation in Indian languages, mainly for builders. | Free API quota | from ₹9,999 |
 | [Seed Music](https://block4roots.com/tools/seedmusic) | Create royalty-free songs with Seed Music AI. Turn prompts, lyrics, moods, and audio ideas into expressive vocal and instrumental music onl… | Starter credits; 10 credits per song draft | from $14.9 |
 | [Sidesly](https://block4roots.com/tools/sidesly) | AI line reader for actors: rehearse scripts with responsive AI cue partners; free tier, paid plans from $9/month. | Yes | from $9 |
@@ -276,7 +277,7 @@ Top 3 picks for this job: [https://block4roots.com/best-ai-tools/audio](https://
 | [Suno](https://block4roots.com/tools/suno) | Makes full songs with vocals from a text prompt. | 50 credits per day | from $10 |
 | [Therefor](https://block4roots.com/tools/therefor) | AI remembrance, voice preservation, and conversational memorial web app to converse privately via text or synthesized voice. | Yes | free / see site |
 | [Udio](https://block4roots.com/tools/udio) | AI music generator with detailed editing. | 10 credits/day, 100/month cap; full songs capped at 3/day | from $10 |
-| [Words into Music](https://block4roots.com/tools/wordsintomusic) | Turns a written idea or your own lyrics into a finished song with vocals in English, Spanish, German, French or Portuguese, with an MP3 dow… | Yes | free / see site |
+| [Words into Music](https://block4roots.com/tools/wordsintomusic) | Turns a written idea or your own lyrics into a finished song with vocals in English, Spanish, German, French or Portuguese, with an MP3 dow… | Yes | from $9.99 |
 
 ## Design and slides
 
@@ -296,7 +297,7 @@ Top 3 picks for this job: [https://block4roots.com/best-ai-tools/design](https:/
 | [Microsoft Designer](https://block4roots.com/tools/microsoft-designer) | Makes posters, social posts, invites and AI images from a short description. | Limited AI credits each month on free | free / see site |
 | [Napkin AI](https://block4roots.com/tools/napkin) | Turns text into diagrams and infographics. | 500 AI credits/week; watermarked free visuals | from $9 |
 | [PatentFig AI](https://block4roots.com/tools/patentfigai) | AI-native patent drawings, ready for filing. | 20 signup credits + 10 credits/day | from $20 |
-| [SciDraw AI](https://block4roots.com/tools/scidrawai) | AI scientific figure & illustration maker for research and teaching. | Yes | free / see site |
+| [SciDraw AI](https://block4roots.com/tools/scidrawai) | AI scientific figure & illustration maker for research and teaching. | 10 signup credits + 5 free credits daily | from $20 |
 
 ## Grow on social
 
@@ -350,6 +351,7 @@ Top 3 picks for this job: [https://block4roots.com/best-ai-tools/automation](htt
 | [n8n](https://block4roots.com/tools/n8n) | Workflow automation you can self-host, with AI agent nodes. | Self-hosted Community: unlimited executions | free / see site |
 | [Pabbly Connect](https://block4roots.com/tools/pabbly-connect) | Connects your apps (Google Sheets, WhatsApp, Razorpay and more) to automate work. Made in India. | 100 tasks per month | from ₹1,138 |
 | [TinyCommand](https://block4roots.com/tools/tinycommand) | No-code forms, connected tables, workflows, AI agent steps and email tools in one workspace. | 1,000 credits/month, 1 seat | from $19 |
+| [XCrawl](https://block4roots.com/tools/xcrawl) | XCrawl is a web data API for AI builders: scrape, crawl, map and search the web and get clean JSON or Markdown back. | 1,000 free credits (one-time, no card), about 1,000 pages | from $8 |
 | [Zapier](https://block4roots.com/tools/zapier) | Connects thousands of apps with simple automations. | 100 tasks/month, two-step Zaps only | from $29.99 |
 
 ## Code
@@ -369,7 +371,6 @@ Top 3 picks for this job: [https://block4roots.com/best-ai-tools/code](https://b
 | [Replit](https://block4roots.com/tools/replit) | Build and host apps in the browser with an AI agent. | Daily Agent credits; 1 published app | from $20 |
 | [v0](https://block4roots.com/tools/v0) | Vercel's tool for generating web interfaces. | 7 messages/day; $5 credits for new users | from $30 |
 | [Windsurf](https://block4roots.com/tools/windsurf) | Multi-agent manager and IDE for running local and cloud agents. | Light daily/weekly quota | from $20 |
-| [XCrawl](https://block4roots.com/tools/xcrawl) | XCrawl is a web data API for AI builders: scrape, crawl, map and search the web and get clean JSON or Markdown back. | 1,000 one-time free credits | from $8 |
 
 ## How this list is made
 
