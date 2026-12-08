@@ -2,7 +2,7 @@
 
 A hand-checked list of **349 AI tools with a real free plan**, with free limits and paid prices in ₹ where the maker shows them. Every free plan and price is checked on the tool's own site.
 
-Updated automatically every day from [Block4Roots](https://block4roots.com), a beginner-first AI tool finder. Last update: **07 Dec 2026**.
+Updated automatically every day from [Block4Roots](https://block4roots.com), a beginner-first AI tool finder. Last update: **08 Dec 2026**.
 
 - Not sure which one to pick? Tell [Block4Roots](https://block4roots.com) the job ("make a thumbnail", "summarise my notes") and get the top 3 tools for it.
 - Hindi users: see [AI tools in Hindi](https://block4roots.com/ai-tools-in-hindi).
@@ -241,10 +241,10 @@ Top 3 picks for this job: [https://block4roots.com/best-ai-tools/video](https://
 | [Captions](https://block4roots.com/tools/captions) | A phone and web app that adds animated captions to talking videos and can trim, dub and clean them up with AI. | 60–200 lifetime credits, one template, no watermark | from $9.99 |
 | [Clipchamp](https://block4roots.com/tools/clipchamp) 🇮🇳 | Microsoft's free video editor with AI subtitles, AI voiceovers and silence removal. | 1080p exports with no watermark | from ₹689 |
 | [Cutroom](https://block4roots.com/tools/cutroom) | Edit videos by chat, review the plan, approve the render. | Free credits on sign-up (amount not stated) | from $9.9 |
-| [Deep Face Cam](https://block4roots.com/tools/deepfacecam844) | Deep Face Cam is an open-source desktop application for local image, video, and live-camera face swaps on macOS and Windows. | Yes | free / see site |
-| [Deep Face Cam](https://block4roots.com/tools/deepfacecam571) | Deep Face Cam is an open-source desktop application for local image, video, and live-camera face swaps on macOS and Windows. | Yes | free / see site |
-| [Deep Face Cam](https://block4roots.com/tools/deepfacecam519) | Deep Face Cam is an open-source desktop application for local image, video, and live-camera face swaps on macOS and Windows. | Yes | free / see site |
 | [Deep Face Cam](https://block4roots.com/tools/deepfacecam) | Deep Face Cam is an open-source desktop application for local image, video, and live-camera face swaps on macOS and Windows. | Yes | free / see site |
+| [Deep Face Cam](https://block4roots.com/tools/deepfacecam844) | Deep Face Cam is an open-source desktop application for local image, video, and live-camera face swaps on macOS and Windows. | Yes | free / see site |
+| [Deep Face Cam](https://block4roots.com/tools/deepfacecam519) | Deep Face Cam is an open-source desktop application for local image, video, and live-camera face swaps on macOS and Windows. | Yes | free / see site |
+| [Deep Face Cam](https://block4roots.com/tools/deepfacecam571) | Deep Face Cam is an open-source desktop application for local image, video, and live-camera face swaps on macOS and Windows. | Yes | free / see site |
 | [DeepSwapAI](https://block4roots.com/tools/deepswapai) | AI face swap for photos, videos and GIFs: batch and multi-face swap, HD, no watermark. | Yes | free / see site |
 | [Descript](https://block4roots.com/tools/descript) | Edit video and podcasts by editing the transcript. | 60 media min/month; 720p watermarked exports | from $24 |
 | [Domer AI](https://block4roots.com/tools/domerai) | AI video generator that turns text prompts into short videos with AI visuals, voiceover and subtitles. | 10 free credits | free / see site |
@@ -267,7 +267,7 @@ Top 3 picks for this job: [https://block4roots.com/best-ai-tools/video](https://
 | [Kling AI](https://block4roots.com/tools/kling) | Text and image to video with smooth motion. | Free Basic plan gives login credits; Kling does not publish the amount. Free clips are watermarked. | from $8.8 |
 | [LipSyncTool](https://block4roots.com/tools/lipsynctool) | AI lip sync video generator for photos and videos. Add audio or text, create natural mouth movements, preview your result, and download you… | Limited daily trial; video and audio up to 10 s each | free / see site |
 | [ListingVideo](https://block4roots.com/tools/listingvideo) | ListingVideo turns one set of listing photos into six editable vertical Reels. | 1 listing (6 Reels) from up to 20 photos; 2 edits in 7 days | from $69 |
-| [Local AI Video](https://block4roots.com/tools/localaivideo) | An open-source local AI video generator for text-to-video and image-to-video with matching sound, up to 720p. | Yes | free / see site |
+| [Local AI Video](https://block4roots.com/tools/localaivideo) | An open-source local AI video generator for text-to-video and image-to-video with matching sound, up to 720p. | No credits; runs on your own computer | free / see site |
 | [Luma Dream Machine](https://block4roots.com/tools/luma) | AI creative agent for images, videos, and marketing assets. | Yes | from $30 |
 | [Lyriclip](https://block4roots.com/tools/lyriclip) | AI lyric videos for independent artists: free preview, $29 per song. | 12-15 s preview; up to 3 free versions per song | free / see site |
 | [LyricVideoGen Web Portrait Lab](https://block4roots.com/tools/lyricvideogenwebportraitlab) | Produce teasers for 9:16 platforms | 1 free 60s auto-align; manual timing and MP4 export unlimited | free / see site |
@@ -328,7 +328,7 @@ Top 3 picks for this job: [https://block4roots.com/best-ai-tools/audio](https://
 | [LALAL.AI](https://block4roots.com/tools/lalal-ai) | Splits any song into vocals and music, or removes background noise from a recording. | 10 minutes of processing, 200 MB per file | from $7.5 |
 | [Lazybird](https://block4roots.com/tools/lazybird) | Turn scripts into voiceovers that sound human. Clone your own voice, design a new one from a description, and speak any language. Start fre… | Yes | free / see site |
 | [Local AI Audio](https://block4roots.com/tools/local-ai-audio) | Open-source offline transcription, SRT subtitles, text-to-speech and voice cloning for Mac and Windows. | Unlimited; offline, no credits | free / see site |
-| [Local AI Music](https://block4roots.com/tools/localaimusic) | An open-source offline AI music generator that turns a prompt or lyrics into complete songs with vocals on Mac and Windows. | Yes | free / see site |
+| [Local AI Music](https://block4roots.com/tools/localaimusic) | An open-source offline AI music generator that turns a prompt or lyrics into complete songs with vocals on Mac and Windows. | Unlimited offline generation, no credits | free / see site |
 | [MakeBeat](https://block4roots.com/tools/makebeat) | Free online AI beat maker | Yes | free / see site |
 | [Murf](https://block4roots.com/tools/murf) 🇮🇳 | Text-to-speech and AI voice agents for businesses. | 10 min voice; no downloads | from $29 |
 | [Remove Background Noise](https://block4roots.com/tools/removebackgroundnoise) | AI noise reduction for audio and video. Preview 30 seconds free, then pay once to clean the full recording and download a clear WAV or MP4. | 30-sec preview; 1/day without sign-in, 3 when signed in | free / see site |
@@ -364,12 +364,12 @@ Top 3 picks for this job: [https://block4roots.com/best-ai-tools/design](https:/
 | [PatentFig AI](https://block4roots.com/tools/patentfigai) | AI-native patent drawings, ready for filing. | 20 signup credits + 10 credits/day | from $20 |
 | [PlanCaliber](https://block4roots.com/tools/plancaliber) | Browser-based 2D/3D floor plan CAD, AI sketch/PDF-to-CAD, site plan maker & US building-code calculators. | Yes | free / see site |
 | [SciDraw AI](https://block4roots.com/tools/scidrawai) | AI scientific figure & illustration maker for research and teaching. | 10 signup credits + 5 free credits daily | from $20 |
+| [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai355) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | Yes | free / see site |
+| [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai521) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | Yes | free / see site |
 | [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai49) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | Yes | free / see site |
 | [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai971) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | Yes | free / see site |
-| [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai738) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | Yes | free / see site |
-| [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai521) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | Yes | free / see site |
 | [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai961) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | Yes | free / see site |
-| [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai355) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | Yes | free / see site |
+| [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai738) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | Yes | free / see site |
 | [VSDX.app](https://block4roots.com/tools/vsdxapp483) | Open, edit and save .vsdx and .vsd files natively on macOS, with AI that drafts diagrams from one sentence. | Yes | free / see site |
 | [VSDX.app](https://block4roots.com/tools/vsdxapp) | Open, edit and save .vsdx and .vsd files natively on macOS, with AI that drafts diagrams from one sentence. | Yes | free / see site |
 
