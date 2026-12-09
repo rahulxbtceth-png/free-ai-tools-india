@@ -2,7 +2,7 @@
 
 A hand-checked list of **349 AI tools with a real free plan**, with free limits and paid prices in ₹ where the maker shows them. Every free plan and price is checked on the tool's own site.
 
-Updated automatically every day from [Block4Roots](https://block4roots.com), a beginner-first AI tool finder. Last update: **08 Dec 2026**.
+Updated automatically every day from [Block4Roots](https://block4roots.com), a beginner-first AI tool finder. Last update: **09 Dec 2026**.
 
 - Not sure which one to pick? Tell [Block4Roots](https://block4roots.com) the job ("make a thumbnail", "summarise my notes") and get the top 3 tools for it.
 - Hindi users: see [AI tools in Hindi](https://block4roots.com/ai-tools-in-hindi).
@@ -243,8 +243,8 @@ Top 3 picks for this job: [https://block4roots.com/best-ai-tools/video](https://
 | [Cutroom](https://block4roots.com/tools/cutroom) | Edit videos by chat, review the plan, approve the render. | Free credits on sign-up (amount not stated) | from $9.9 |
 | [Deep Face Cam](https://block4roots.com/tools/deepfacecam) | Deep Face Cam is an open-source desktop application for local image, video, and live-camera face swaps on macOS and Windows. | Yes | free / see site |
 | [Deep Face Cam](https://block4roots.com/tools/deepfacecam844) | Deep Face Cam is an open-source desktop application for local image, video, and live-camera face swaps on macOS and Windows. | Yes | free / see site |
-| [Deep Face Cam](https://block4roots.com/tools/deepfacecam519) | Deep Face Cam is an open-source desktop application for local image, video, and live-camera face swaps on macOS and Windows. | Yes | free / see site |
 | [Deep Face Cam](https://block4roots.com/tools/deepfacecam571) | Deep Face Cam is an open-source desktop application for local image, video, and live-camera face swaps on macOS and Windows. | Yes | free / see site |
+| [Deep Face Cam](https://block4roots.com/tools/deepfacecam519) | Deep Face Cam is an open-source desktop application for local image, video, and live-camera face swaps on macOS and Windows. | Yes | free / see site |
 | [DeepSwapAI](https://block4roots.com/tools/deepswapai) | AI face swap for photos, videos and GIFs: batch and multi-face swap, HD, no watermark. | Yes | free / see site |
 | [Descript](https://block4roots.com/tools/descript) | Edit video and podcasts by editing the transcript. | 60 media min/month; 720p watermarked exports | from $24 |
 | [Domer AI](https://block4roots.com/tools/domerai) | AI video generator that turns text prompts into short videos with AI visuals, voiceover and subtitles. | 10 free credits | free / see site |
@@ -364,9 +364,9 @@ Top 3 picks for this job: [https://block4roots.com/best-ai-tools/design](https:/
 | [PatentFig AI](https://block4roots.com/tools/patentfigai) | AI-native patent drawings, ready for filing. | 20 signup credits + 10 credits/day | from $20 |
 | [PlanCaliber](https://block4roots.com/tools/plancaliber) | Browser-based 2D/3D floor plan CAD, AI sketch/PDF-to-CAD, site plan maker & US building-code calculators. | Yes | free / see site |
 | [SciDraw AI](https://block4roots.com/tools/scidrawai) | AI scientific figure & illustration maker for research and teaching. | 10 signup credits + 5 free credits daily | from $20 |
+| [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai49) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | Yes | free / see site |
 | [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai355) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | Yes | free / see site |
 | [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai521) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | Yes | free / see site |
-| [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai49) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | Yes | free / see site |
 | [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai971) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | Yes | free / see site |
 | [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai961) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | Yes | free / see site |
 | [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai738) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | Yes | free / see site |
