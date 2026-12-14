@@ -2,7 +2,7 @@
 
 A hand-checked list of **401 AI tools with a real free plan**, with free limits and paid prices in ₹ where the maker shows them. Every free plan and price is checked on the tool's own site.
 
-Updated automatically every day from [Block4Roots](https://block4roots.com), a beginner-first AI tool finder. Last update: **13 Dec 2026**.
+Updated automatically every day from [Block4Roots](https://block4roots.com), a beginner-first AI tool finder. Last update: **14 Dec 2026**.
 
 - Not sure which one to pick? Tell [Block4Roots](https://block4roots.com) the job ("make a thumbnail", "summarise my notes") and get the top 3 tools for it.
 - Hindi users: see [AI tools in Hindi](https://block4roots.com/ai-tools-in-hindi).
@@ -201,7 +201,7 @@ Top 3 picks for this job: [https://block4roots.com/best-ai-tools/image](https://
 | [Loras AI](https://block4roots.com/tools/lorasai) | Train custom LoRA models and fine-tuned AI models online in your browser: upload images, pick a base model, get a ready-to-use LoRA without… | Yes | free / see site |
 | [MakeImg](https://block4roots.com/tools/makeimg) | Turn a text prompt or a photo into a new image. Pick from 11 AI models, set the ratio, generate in seconds, and keep editing in the same wo… | Yes | free / see site |
 | [MakeMyBookCover](https://block4roots.com/tools/makemybookcover) | MakeMyBookCover turns a title, genre, and story brief into a KDP ebook cover and paperback wrap. | 3 AI generations, valid 7 days; watermarked 1080px previews | free / see site |
-| [MyVisionGrid](https://block4roots.com/tools/myvisiongrid) | Freemium AI 2027 vision board maker turning a selfie into a 3x3 printable poster and phone wallpaper (free Tile #1 preview + $9.90+ packs). | Yes | free / see site |
+| [MyVisionGrid](https://block4roots.com/tools/myvisiongrid) | Freemium AI 2027 vision board maker turning a selfie into a 3x3 printable poster and phone wallpaper (free Tile #1 preview + $9.90+ packs). | 1 free personalized tile, no login or card | free / see site |
 | [Nano Banana](https://block4roots.com/tools/nanobanana) | Use Nano Banana 2 online for headshots, product photos and image edits | Yes | free / see site |
 | [Nano Banana 3](https://block4roots.com/tools/nanobanana3) | Standalone text-to-image tool for generating 1K images from prompts, editing generated visuals on-site, and downloading transparent PNGs. | Yes | free / see site |
 | [nanobanana0](https://block4roots.com/tools/nanobanana0) | AI image generation and editing with Nano Banana 2.1 and 40+ models | Yes | from $17.99 |
@@ -264,9 +264,9 @@ Top 3 picks for this job: [https://block4roots.com/best-ai-tools/video](https://
 | [Clipchamp](https://block4roots.com/tools/clipchamp) 🇮🇳 | Microsoft's free video editor with AI subtitles, AI voiceovers and silence removal. | 1080p exports with no watermark | from ₹689 |
 | [Cutroom](https://block4roots.com/tools/cutroom) | Edit videos by chat, review the plan, approve the render. | Free credits on sign-up (amount not stated) | from $9.9 |
 | [Deep Face Cam](https://block4roots.com/tools/deepfacecam519) | Deep Face Cam is an open-source desktop application for local image, video, and live-camera face swaps on macOS and Windows. | Yes | free / see site |
-| [Deep Face Cam](https://block4roots.com/tools/deepfacecam571) | Deep Face Cam is an open-source desktop application for local image, video, and live-camera face swaps on macOS and Windows. | Yes | free / see site |
-| [Deep Face Cam](https://block4roots.com/tools/deepfacecam) | Deep Face Cam is an open-source desktop application for local image, video, and live-camera face swaps on macOS and Windows. | Yes | free / see site |
 | [Deep Face Cam](https://block4roots.com/tools/deepfacecam844) | Deep Face Cam is an open-source desktop application for local image, video, and live-camera face swaps on macOS and Windows. | Yes | free / see site |
+| [Deep Face Cam](https://block4roots.com/tools/deepfacecam) | Deep Face Cam is an open-source desktop application for local image, video, and live-camera face swaps on macOS and Windows. | Yes | free / see site |
+| [Deep Face Cam](https://block4roots.com/tools/deepfacecam571) | Deep Face Cam is an open-source desktop application for local image, video, and live-camera face swaps on macOS and Windows. | Yes | free / see site |
 | [Descript](https://block4roots.com/tools/descript) | Edit video and podcasts by editing the transcript. | 60 media min/month; 720p watermarked exports | from $24 |
 | [Domer AI](https://block4roots.com/tools/domerai) | AI video generator that turns text prompts into short videos with AI visuals, voiceover and subtitles. | 10 free credits | free / see site |
 | [DubbingNow](https://block4roots.com/tools/dubbingnow) | AI dubbing for single-speaker videos and audio, in 12 languages. | Yes | free / see site |
@@ -294,11 +294,11 @@ Top 3 picks for this job: [https://block4roots.com/best-ai-tools/video](https://
 | [Local AI Video](https://block4roots.com/tools/localaivideo) | An open-source local AI video generator for text-to-video and image-to-video with matching sound, up to 720p. | No credits; runs on your own computer | free / see site |
 | [Lyriclip](https://block4roots.com/tools/lyriclip) | AI lyric videos for independent artists: free preview, $29 per song. | 12-15 s preview; up to 3 free versions per song | free / see site |
 | [LyricVideoGen Web Portrait Lab](https://block4roots.com/tools/lyricvideogenwebportraitlab) | Produce teasers for 9:16 platforms | 1 free 60s auto-align; manual timing and MP4 export unlimited | free / see site |
-| [magi2 – AI Video Generator with Sound](https://block4roots.com/tools/magi2aivideogeneratorwithsound) | Free AI Video Generator with Sound using MAGI-2 for 5s 1080p clips from text, photos, or reference images (independent site, not affiliated… | Yes | free / see site |
+| [magi2 – AI Video Generator with Sound](https://block4roots.com/tools/magi2aivideogeneratorwithsound) | Free AI Video Generator with Sound using MAGI-2 for 5s 1080p clips from text, photos, or reference images (independent site, not affiliated… | 10 free credits for new accounts | free / see site |
 | [Melies AI](https://block4roots.com/tools/meliesai) | Turn a prompt or photo into cinematic video with sound | 4 free credits on sign-up | free / see site |
 | [Mianvo](https://block4roots.com/tools/mianvo) | Create AI videos, images and audio in one creative workspace | 5 free credits/day | free / see site |
 | [motion control ai](https://block4roots.com/tools/motioncontrolai) | Motion Control AI video generator — transfer body rhythm and gestures from a reference motion video onto one character image. | Yes | free / see site |
-| [Muvi](https://block4roots.com/tools/muvi) | AI video and image studio with 20+ models, including Veo 3.1, Kling, Seedance and Wan, for text-to-video and image-to-video. | Yes | free / see site |
+| [Muvi](https://block4roots.com/tools/muvi) | AI video and image studio with 20+ models, including Veo 3.1, Kling, Seedance and Wan, for text-to-video and image-to-video. | Yes | from $9.99 |
 | [My Faceless Reels](https://block4roots.com/tools/myfacelessreels) | Create faceless reels with AI voices, visuals and captions — no filming. | Yes | free / see site |
 | [Nuzza AI](https://block4roots.com/tools/nuzzaai) | Turn photos into videos with Nuzza AI. Animate portraits, bring product photos to life, or try trending video templates. Create online, dow… | Yes | free / see site |
 | [Orelon AI](https://block4roots.com/tools/orelonai) | AI video generator that turns a prompt, script or image into cinematic clips with consistent characters and scenes. | 10 welcome credits; no card needed | from $9 |
@@ -402,15 +402,15 @@ Top 3 picks for this job: [https://block4roots.com/best-ai-tools/design](https:/
 | [RAUMLENS](https://block4roots.com/tools/raumlens) | Turn a yard photo into a landscape concept plus a planting plan matched to your climate, sunlight and maintenance goals. | Yes | free / see site |
 | [San Xuan Tang · AI Feng Shui Floor Plan…](https://block4roots.com/tools/sanxuantangaifengshuifloorplan) | Upload a floor plan for a room-by-room AI feng shui report based on Xuan Kong Flying Stars, Ba Zhai and Form School, with annotated plan. F… | Yes | free / see site |
 | [SciDraw AI](https://block4roots.com/tools/scidrawai) | AI scientific figure & illustration maker for research and teaching. | 10 signup credits + 5 free credits daily | from $20 |
-| [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai971) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | Yes | free / see site |
-| [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai49) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | Yes | free / see site |
-| [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai961) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | Yes | free / see site |
+| [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai355) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | Yes | free / see site |
 | [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai738) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | Yes | free / see site |
 | [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai521) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | Yes | free / see site |
-| [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai355) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | Yes | free / see site |
+| [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai961) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | Yes | free / see site |
+| [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai971) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | Yes | free / see site |
+| [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai49) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | Yes | free / see site |
 | [Spaceora](https://block4roots.com/tools/spaceora) | AI home design with real furniture and climate-matched plants. | Yes | free / see site |
-| [VSDX.app](https://block4roots.com/tools/vsdxapp) | Open, edit and save .vsdx and .vsd files natively on macOS, with AI that drafts diagrams from one sentence. | Yes | free / see site |
 | [VSDX.app](https://block4roots.com/tools/vsdxapp483) | Open, edit and save .vsdx and .vsd files natively on macOS, with AI that drafts diagrams from one sentence. | Yes | free / see site |
+| [VSDX.app](https://block4roots.com/tools/vsdxapp) | Open, edit and save .vsdx and .vsd files natively on macOS, with AI that drafts diagrams from one sentence. | Yes | free / see site |
 
 ## Grow on social
 
@@ -471,7 +471,7 @@ Top 3 picks for this job: [https://block4roots.com/best-ai-tools/automation](htt
 | [IFTTT](https://block4roots.com/tools/ifttt) | Simple "if this, then that" automations between apps and smart devices. | 1,000 credits/month; unlimited Applets | from $2.99 |
 | [Make](https://block4roots.com/tools/make) | Visual automation builder with a generous free plan. | 1,000 operations/month; 15-min minimum run interval | from $10.59 |
 | [MiroFish](https://block4roots.com/tools/mirofish) | MiroFish / AI Simulation Chat for Scenario Prediction | Yes | free / see site |
-| [Moltgate](https://block4roots.com/tools/moltgate) | Create a paid service with a clear price, scope and delivery time. Share your link, get paid upfront, and automate what sells. | Yes | free / see site |
+| [Moltgate](https://block4roots.com/tools/moltgate) | Create a paid service with a clear price, scope and delivery time. Share your link, get paid upfront, and automate what sells. | 1 offer published free | free / see site |
 | [Money Map Coach](https://block4roots.com/tools/moneymapcoach) | Free AI coach from the book Forget AI. Show Me The Money. Finds where the money is stuck in your business. | Yes | free / see site |
 | [n8n](https://block4roots.com/tools/n8n) | Workflow automation you can self-host, with AI agent nodes. | Self-hosted Community: unlimited executions | free / see site |
 | [OpenLinker](https://block4roots.com/tools/openlinker) | OpenLinker is a platform to connect, call and coordinate AI agents, MCP tools and multi-agent workflows. | Yes | free / see site |
