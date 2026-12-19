@@ -1,8 +1,8 @@
 # Free AI tools for Indians (2026)
 
-A hand-checked list of **450 AI tools with a real free plan**, with free limits and paid prices in ₹ where the maker shows them. Every free plan and price is checked on the tool's own site.
+A hand-checked list of **449 AI tools with a real free plan**, with free limits and paid prices in ₹ where the maker shows them. Every free plan and price is checked on the tool's own site.
 
-Updated automatically every day from [Block4Roots](https://block4roots.com), a beginner-first AI tool finder. Last update: **18 Dec 2026**.
+Updated automatically every day from [Block4Roots](https://block4roots.com), a beginner-first AI tool finder. Last update: **19 Dec 2026**.
 
 - Not sure which one to pick? Tell [Block4Roots](https://block4roots.com) the job ("make a thumbnail", "summarise my notes") and get the top 3 tools for it.
 - Hindi users: see [AI tools in Hindi](https://block4roots.com/ai-tools-in-hindi).
@@ -16,7 +16,7 @@ Legend: 🇮🇳 = works in Hindi. Prices change often, so always confirm on the
 - [Write and edit](#write-and-edit) (26)
 - [Research and summarise](#research-and-summarise) (29)
 - [Learn and exam prep](#learn-and-exam-prep) (27)
-- [Make images](#make-images) (91)
+- [Make images](#make-images) (90)
 - [Make and edit video](#make-and-edit-video) (113)
 - [Voice and music](#voice-and-music) (38)
 - [Design and slides](#design-and-slides) (29)
@@ -53,8 +53,8 @@ Top 3 picks for this job: [https://block4roots.com/best-ai-tools/chat](https://b
 | [Wolha](https://block4roots.com/tools/wolha) | AI character chat written as interactive fiction for Korean webtoon romance and BL readers. | Yes | free / see site |
 | [Yuppop](https://block4roots.com/tools/yuppop) | Create trending videos, images and more with AI, plus free online creator tools | Yes | free / see site |
 | [소곤점방 (Sogonjeombang) — Online Saju & Ta…](https://block4roots.com/tools/sogonjeombangonlinesajutarot) | Online saju (four pillars) and tarot with three cards you pick yourself, an AI companion to talk to at night, and a snowy 3D lakeside you c… | Yes | free / see site |
-| [九曜印占](https://block4roots.com/tools/tool147) | 九曜印占：免费印度占星排盘，支持生时校准与有盘面依据的中文深度解读。 | Yes | free / see site |
 | [九曜印占](https://block4roots.com/tools/tool800) | 九曜印占：免费印度占星排盘，支持生时校准与有盘面依据的中文深度解读。 | Yes | free / see site |
+| [九曜印占](https://block4roots.com/tools/tool147) | 九曜印占：免费印度占星排盘，支持生时校准与有盘面依据的中文深度解读。 | Yes | free / see site |
 
 ## Write and edit
 
@@ -197,13 +197,12 @@ Top 3 picks for this job: [https://block4roots.com/best-ai-tools/image](https://
 | [Google Photos](https://block4roots.com/tools/google-photos) 🇮🇳 | Edit your phone photos by typing or saying what you want changed, in English or Hindi. | Free AI edits on Android; no limit published by Google | free / see site |
 | [HD Image Enhancer](https://block4roots.com/tools/hdimageenhancer) | Enhance blurry, pixelated or low-resolution photos in one click. | 20 credits/day (~5 images) | free / see site |
 | [Hypir](https://block4roots.com/tools/hypir) | Upload a blurry, small or old photo and get a sharper 2K or 4K version in about a minute. Faces stay the same. | Yes | free / see site |
-| [Ideogram](https://block4roots.com/tools/ideogram) | Generative media platform for images, video, apps and APIs. | 10 slow credits/week, public | from $20 |
 | [Image Studio](https://block4roots.com/tools/imagestudio) | Create watermark-free high-res AI images from a text prompt in about 30 seconds. | Yes | free / see site |
 | [Image to Image](https://block4roots.com/tools/imagetoimage) | Online AI photo editor that changes any photo with a simple text prompt while keeping subject, pose, and layout. | Yes | free / see site |
 | [ImageToImageAI](https://block4roots.com/tools/imagetoimageai) | Transform existing photos with reference-based AI editing | 10 free credits after sign-up | free / see site |
 | [ImageUpscale](https://block4roots.com/tools/imageupscale) | AI image upscaler: enlarge a JPG, PNG or WebP 2× or 4×. New accounts get free credits. PNG downloads, no watermark. | 30 free credits, once | free / see site |
 | [ImgUpscaler](https://block4roots.com/tools/imgupscaler) | Free AI Image Upscaler, made simple. | 2 images/day up to 8 MP | free / see site |
-| [JiffyPic](https://block4roots.com/tools/jiffypic) | Free AI image editor: change outfits or hair color, remove people and objects, and restore old photos with one text prompt. No sign-up, no… | Yes | free / see site |
+| [JiffyPic](https://block4roots.com/tools/jiffypic) | Free AI image editor: change outfits or hair color, remove people and objects, and restore old photos with one text prompt. No sign-up, no… | Up to 1,000 edits/day; first daily edit faster | free / see site |
 | [Krea](https://block4roots.com/tools/krea) | AI studio for images, videos, and an AI creative agent. | 100 compute units/day | from $9 |
 | [LensPrompts](https://block4roots.com/tools/lensprompts) | Free, tested AI image and video prompts. Copy in one click | Yes | free / see site |
 | [Leonardo AI](https://block4roots.com/tools/leonardo) | Image generator with many styles and game-art tools. | 150 fast tokens/day | from $12 |
@@ -213,13 +212,13 @@ Top 3 picks for this job: [https://block4roots.com/best-ai-tools/image](https://
 | [Loras AI](https://block4roots.com/tools/lorasai) | Train custom LoRA models and fine-tuned AI models online in your browser: upload images, pick a base model, get a ready-to-use LoRA without… | Yes | free / see site |
 | [MakeImg](https://block4roots.com/tools/makeimg) | Turn a text prompt or a photo into a new image. Pick from 11 AI models, set the ratio, generate in seconds, and keep editing in the same wo… | Yes | free / see site |
 | [MakeMyBookCover](https://block4roots.com/tools/makemybookcover) | MakeMyBookCover turns a title, genre, and story brief into a KDP ebook cover and paperback wrap. | 3 AI generations, valid 7 days; watermarked 1080px previews | free / see site |
-| [MapMC AI Texture Generator](https://block4roots.com/tools/mapmcaitexturegenerator) | Generate and edit Minecraft block and item textures from prompts. One free generation; later generations use paid Credits. | Yes | free / see site |
+| [MapMC AI Texture Generator](https://block4roots.com/tools/mapmcaitexturegenerator) | Generate and edit Minecraft block and item textures from prompts. One free generation; later generations use paid Credits. | 1 free website trial, then paid Credits | free / see site |
 | [MyVisionGrid](https://block4roots.com/tools/myvisiongrid) | Freemium AI 2027 vision board maker turning a selfie into a 3x3 printable poster and phone wallpaper (free Tile #1 preview + $9.90+ packs). | 1 free personalized tile, no login or card | free / see site |
 | [Nano Banana](https://block4roots.com/tools/nanobanana) | Use Nano Banana 2 online for headshots, product photos and image edits | Yes | free / see site |
 | [Nano Banana 3](https://block4roots.com/tools/nanobanana3) | Standalone text-to-image tool for generating 1K images from prompts, editing generated visuals on-site, and downloading transparent PNGs. | Yes | free / see site |
 | [Nano Banana CN](https://block4roots.com/tools/nanobananacn) | Chinese AI image and video studio using Nano Banana, GPT Image and Seedance. Independent third-party, not affiliated with Google. | Yes | free / see site |
 | [nanobanana0](https://block4roots.com/tools/nanobanana0) | AI image generation and editing with Nano Banana 2.1 and 40+ models | Yes | from $17.99 |
-| [NanoBananaGen](https://block4roots.com/tools/nanobananagen) | NanoBananaGen brings Nano Banana 3 into the browser for image generation and editing. Start from a text prompt or a reference photo, then r… | Yes | free / see site |
+| [NanoBananaGen](https://block4roots.com/tools/nanobananagen) | NanoBananaGen brings Nano Banana 3 into the browser for image generation and editing. Start from a text prompt or a reference photo, then r… | 2 free 1K images | free / see site |
 | [Nestari](https://block4roots.com/tools/nestari) | Free AI room design from one photo—first two designs need no login or card. | First 2 designs free without login; +3 with Google sign-in | free / see site |
 | [Open AI Image](https://block4roots.com/tools/openaiimage) | Open AI Image is an independent AI image generation and editing studio for prompts and reference photos. Not affiliated with OpenAI. | 10 credits | from $14.9 |
 | [Photo Enhancer](https://block4roots.com/tools/photoenhancer) | Enhance your images online for free with our AI. Instantly improve resolution, clarity, and overall quality with just a click. | Yes | free / see site |
@@ -283,10 +282,10 @@ Top 3 picks for this job: [https://block4roots.com/best-ai-tools/video](https://
 | [Captions](https://block4roots.com/tools/captions) | A phone and web app that adds animated captions to talking videos and can trim, dub and clean them up with AI. | 60–200 lifetime credits, one template, no watermark | from $9.99 |
 | [Clipchamp](https://block4roots.com/tools/clipchamp) 🇮🇳 | Microsoft's free video editor with AI subtitles, AI voiceovers and silence removal. | 1080p exports with no watermark | from ₹689 |
 | [Cutroom](https://block4roots.com/tools/cutroom) | Edit videos by chat, review the plan, approve the render. | Free credits on sign-up (amount not stated) | from $9.9 |
-| [Deep Face Cam](https://block4roots.com/tools/deepfacecam519) | Deep Face Cam is an open-source desktop application for local image, video, and live-camera face swaps on macOS and Windows. | Yes | free / see site |
 | [Deep Face Cam](https://block4roots.com/tools/deepfacecam571) | Deep Face Cam is an open-source desktop application for local image, video, and live-camera face swaps on macOS and Windows. | Yes | free / see site |
-| [Deep Face Cam](https://block4roots.com/tools/deepfacecam844) | Deep Face Cam is an open-source desktop application for local image, video, and live-camera face swaps on macOS and Windows. | Yes | free / see site |
 | [Deep Face Cam](https://block4roots.com/tools/deepfacecam) | Deep Face Cam is an open-source desktop application for local image, video, and live-camera face swaps on macOS and Windows. | Yes | free / see site |
+| [Deep Face Cam](https://block4roots.com/tools/deepfacecam844) | Deep Face Cam is an open-source desktop application for local image, video, and live-camera face swaps on macOS and Windows. | Yes | free / see site |
+| [Deep Face Cam](https://block4roots.com/tools/deepfacecam519) | Deep Face Cam is an open-source desktop application for local image, video, and live-camera face swaps on macOS and Windows. | Yes | free / see site |
 | [Descript](https://block4roots.com/tools/descript) | Edit video and podcasts by editing the transcript. | 60 media min/month; 720p watermarked exports | from $24 |
 | [Domer AI](https://block4roots.com/tools/domerai) | AI video generator that turns text prompts into short videos with AI visuals, voiceover and subtitles. | 10 free credits | free / see site |
 | [DubbingNow](https://block4roots.com/tools/dubbingnow) | AI dubbing for single-speaker videos and audio, in 12 languages. | 30-second free dub trial | from $19 |
@@ -447,11 +446,11 @@ Top 3 picks for this job: [https://block4roots.com/best-ai-tools/design](https:/
 | [San Xuan Tang · AI Feng Shui Floor Plan…](https://block4roots.com/tools/sanxuantangaifengshuifloorplan) | Upload a floor plan for a room-by-room AI feng shui report based on Xuan Kong Flying Stars, Ba Zhai and Form School, with annotated plan. F… | 1 free home + 1 free shop report | free / see site |
 | [SciDraw AI](https://block4roots.com/tools/scidrawai) | AI scientific figure & illustration maker for research and teaching. | 10 signup credits + 5 free credits daily | from $20 |
 | [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai355) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | Yes | free / see site |
-| [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai971) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | Yes | free / see site |
-| [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai738) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | 10 signup credits + 5 daily credits | from $20 |
-| [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai49) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | Yes | free / see site |
 | [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai961) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | 10 signup credits + 5 credits/day | from $20 |
 | [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai521) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | 10 signup credits + 5 daily credits | from $20 |
+| [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai49) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | Yes | free / see site |
+| [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai738) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | 10 signup credits + 5 daily credits | from $20 |
+| [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai971) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | Yes | free / see site |
 | [Spaceora](https://block4roots.com/tools/spaceora) | AI home design with real furniture and climate-matched plants. | Yes | free / see site |
 | [SVGMaker](https://block4roots.com/tools/svgmaker) | Generate editable SVGs from text or trace images in your browser. | Yes | free / see site |
 | [Text Animation](https://block4roots.com/tools/textanimation) | Animate words online and export your design as a GIF, MP4 or PNG. | Yes | free / see site |
