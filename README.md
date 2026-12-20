@@ -501,6 +501,7 @@ Top 3 picks for this job: [https://block4roots.com/best-ai-tools/productivity](h
 | [Vid2Notes](https://block4roots.com/tools/vid2notes) | AI video to notes with screenshots, timestamps, and an AI summary. | Yes | free / see site |
 | [Video2Text](https://block4roots.com/tools/video2text) | Video to text converter: editable transcripts from video and audio, export TXT, SRT or VTT. | Yes | free / see site |
 | [Wispr Flow](https://block4roots.com/tools/wispr-flow) 🇮🇳 | Voice typing app: speak in any app and it writes clean text, including Hindi and Hinglish. | 2,000 words/week desktop; 1,000 mobile | from ₹320 |
+| [ReMynd](https://remyndai.com) | Mac과 AI 에이전트를 위한 로컬 포토그래픽 메모리. | Freemium | - |
 
 ## Automate work
 
