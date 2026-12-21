@@ -2,7 +2,7 @@
 
 A hand-checked list of **449 AI tools with a real free plan**, with free limits and paid prices in ₹ where the maker shows them. Every free plan and price is checked on the tool's own site.
 
-Updated automatically every day from [Block4Roots](https://block4roots.com), a beginner-first AI tool finder. Last update: **20 Dec 2026**.
+Updated automatically every day from [Block4Roots](https://block4roots.com), a beginner-first AI tool finder. Last update: **21 Dec 2026**.
 
 - Not sure which one to pick? Tell [Block4Roots](https://block4roots.com) the job ("make a thumbnail", "summarise my notes") and get the top 3 tools for it.
 - Hindi users: see [AI tools in Hindi](https://block4roots.com/ai-tools-in-hindi).
@@ -282,10 +282,10 @@ Top 3 picks for this job: [https://block4roots.com/best-ai-tools/video](https://
 | [Captions](https://block4roots.com/tools/captions) | A phone and web app that adds animated captions to talking videos and can trim, dub and clean them up with AI. | 60–200 lifetime credits, one template, no watermark | from $9.99 |
 | [Clipchamp](https://block4roots.com/tools/clipchamp) 🇮🇳 | Microsoft's free video editor with AI subtitles, AI voiceovers and silence removal. | 1080p exports with no watermark | from ₹689 |
 | [Cutroom](https://block4roots.com/tools/cutroom) | Edit videos by chat, review the plan, approve the render. | Free credits on sign-up (amount not stated) | from $9.9 |
-| [Deep Face Cam](https://block4roots.com/tools/deepfacecam) | Deep Face Cam is an open-source desktop application for local image, video, and live-camera face swaps on macOS and Windows. | Yes | free / see site |
 | [Deep Face Cam](https://block4roots.com/tools/deepfacecam571) | Deep Face Cam is an open-source desktop application for local image, video, and live-camera face swaps on macOS and Windows. | Yes | free / see site |
-| [Deep Face Cam](https://block4roots.com/tools/deepfacecam519) | Deep Face Cam is an open-source desktop application for local image, video, and live-camera face swaps on macOS and Windows. | Yes | free / see site |
 | [Deep Face Cam](https://block4roots.com/tools/deepfacecam844) | Deep Face Cam is an open-source desktop application for local image, video, and live-camera face swaps on macOS and Windows. | Yes | free / see site |
+| [Deep Face Cam](https://block4roots.com/tools/deepfacecam519) | Deep Face Cam is an open-source desktop application for local image, video, and live-camera face swaps on macOS and Windows. | Yes | free / see site |
+| [Deep Face Cam](https://block4roots.com/tools/deepfacecam) | Deep Face Cam is an open-source desktop application for local image, video, and live-camera face swaps on macOS and Windows. | Yes | free / see site |
 | [Descript](https://block4roots.com/tools/descript) | Edit video and podcasts by editing the transcript. | 60 media min/month; 720p watermarked exports | from $24 |
 | [Domer AI](https://block4roots.com/tools/domerai) | AI video generator that turns text prompts into short videos with AI visuals, voiceover and subtitles. | 10 free credits | free / see site |
 | [DubbingNow](https://block4roots.com/tools/dubbingnow) | AI dubbing for single-speaker videos and audio, in 12 languages. | 30-second free dub trial | from $19 |
@@ -347,10 +347,10 @@ Top 3 picks for this job: [https://block4roots.com/best-ai-tools/video](https://
 | [Runway](https://block4roots.com/tools/runway) | AI video generation and editing studio. | 125 one-time credits; no refresh | from $15 |
 | [Seedance 2.0 AI](https://block4roots.com/tools/seedance20ai) | Seedance 2.0 AI video generator supports text to video and image to video. Add supported reference media, choose model settings, and review… | Yes | free / see site |
 | [Seedance Now](https://block4roots.com/tools/seedance-now) | Independent AI video & image studio. Generate text-to-video and image-to-video clips with Seedance 2.5, Kling 4.0 and Wan 3.0. 5 free credi… | Yes | free / see site |
-| [Short3D](https://block4roots.com/tools/short3d) | Turns a story or topic into a vertical 3D cartoon short with AI voiceover and captions. | Yes | free / see site |
-| [Shortmade](https://block4roots.com/tools/shortmade) | Shortmade is an AI short video maker for turning scripts and prompts into videos with editable storyboards. | Yes | free / see site |
-| [Shotvi](https://block4roots.com/tools/shotvi) | Browser AI video from text or photos, plus talking photo, dance and mukbang. Kling and Seedance. 130 credits after sign-in; packs from $4.9… | Yes | free / see site |
-| [SitePromoVideo](https://block4roots.com/tools/sitepromovideo) | SitePromoVideo turns a sentence or template into a motion graphics MP4 with kinetic typography, explainers, charts and logo animations — no… | Yes | free / see site |
+| [Short3D](https://block4roots.com/tools/short3d) | Turns a story or topic into a vertical 3D cartoon short with AI voiceover and captions. | 20 credits after email verification, covering two scripts, valid 30 days | from $14.99 |
+| [Shortmade](https://block4roots.com/tools/shortmade) | Shortmade is an AI short video maker for turning scripts and prompts into videos with editable storyboards. | 30 sign-up credits once; up to 5 generations/day | free / see site |
+| [Shotvi](https://block4roots.com/tools/shotvi) | Browser AI video from text or photos, plus talking photo, dance and mukbang. Kling and Seedance. 130 credits after sign-in; packs from $4.9… | 130 credits once after sign-in (about 2 Kling clips) | free / see site |
+| [SitePromoVideo](https://block4roots.com/tools/sitepromovideo) | SitePromoVideo turns a sentence or template into a motion graphics MP4 with kinetic typography, explainers, charts and logo animations — no… | 1 script; 1 watermarked ~5s 720p preview | free / see site |
 | [SkyVid](https://block4roots.com/tools/skyvid) | SkyVid turns your ideas into stunning videos and images — fast, simple, and professional. | Yes | free / see site |
 | [Spitnova](https://block4roots.com/tools/spitnova) | Spitnova turns photos into 15-second AI rap videos. Pick a template, upload a portrait or two for a duo, then generate a clip with rap voca… | Yes | free / see site |
 | [Synthesia](https://block4roots.com/tools/synthesia) 🇮🇳 | Studio-style avatar videos for training and business. | 10 min video/month; 500 credits/month | from $29 |
@@ -445,12 +445,12 @@ Top 3 picks for this job: [https://block4roots.com/best-ai-tools/design](https:/
 | [RAUMLENS](https://block4roots.com/tools/raumlens) | Turn a yard photo into a landscape concept plus a planting plan matched to your climate, sunlight and maintenance goals. | Yes | free / see site |
 | [San Xuan Tang · AI Feng Shui Floor Plan…](https://block4roots.com/tools/sanxuantangaifengshuifloorplan) | Upload a floor plan for a room-by-room AI feng shui report based on Xuan Kong Flying Stars, Ba Zhai and Form School, with annotated plan. F… | 1 free home + 1 free shop report | free / see site |
 | [SciDraw AI](https://block4roots.com/tools/scidrawai) | AI scientific figure & illustration maker for research and teaching. | 10 signup credits + 5 free credits daily | from $20 |
-| [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai355) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | 10 sign-up credits + 5 daily credits | from $20 |
 | [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai738) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | 10 signup credits + 5 daily credits | from $20 |
 | [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai521) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | 10 signup credits + 5 daily credits | from $20 |
-| [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai961) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | 10 signup credits + 5 credits/day | from $20 |
-| [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai49) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | Yes | free / see site |
 | [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai971) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | Yes | free / see site |
+| [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai49) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | Yes | free / see site |
+| [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai355) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | 10 sign-up credits + 5 daily credits | from $20 |
+| [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai961) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | 10 signup credits + 5 credits/day | from $20 |
 | [Spaceora](https://block4roots.com/tools/spaceora) | AI home design with real furniture and climate-matched plants. | Yes | free / see site |
 | [SVGMaker](https://block4roots.com/tools/svgmaker) | Generate editable SVGs from text or trace images in your browser. | Yes | free / see site |
 | [Text Animation](https://block4roots.com/tools/textanimation) | Animate words online and export your design as a GIF, MP4 or PNG. | Yes | free / see site |
