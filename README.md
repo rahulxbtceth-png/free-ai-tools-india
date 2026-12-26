@@ -2,7 +2,7 @@
 
 A hand-checked list of **471 AI tools with a real free plan**, with free limits and paid prices in ₹ where the maker shows them. Every free plan and price is checked on the tool's own site.
 
-Updated automatically every day from [Block4Roots](https://block4roots.com), a beginner-first AI tool finder. Last update: **25 Dec 2026**.
+Updated automatically every day from [Block4Roots](https://block4roots.com), a beginner-first AI tool finder. Last update: **26 Dec 2026**.
 
 - Not sure which one to pick? Tell [Block4Roots](https://block4roots.com) the job ("make a thumbnail", "summarise my notes") and get the top 3 tools for it.
 - Hindi users: see [AI tools in Hindi](https://block4roots.com/ai-tools-in-hindi).
@@ -266,7 +266,7 @@ Top 3 picks for this job: [https://block4roots.com/best-ai-tools/image](https://
 | [Try On Up](https://block4roots.com/tools/tryonup) | AI virtual fitting room: preview clothes on your photo. | 10 one-time signup credits, valid 365 days | free / see site |
 | [TryRoomDesign AI Refresh Visualizer](https://block4roots.com/tools/tryroomdesignairefreshvisualiz) | Preview bedroom themes keeping true floorplans | Yes | free / see site |
 | [Unblur Image](https://block4roots.com/tools/unblurimage) | Free online AI photo deblurring tool that fixes camera shake, motion blur, and out-of-focus photos in about 20 seconds with no registration… | 1 free 1K photo/day | free / see site |
-| [VirtualStaging.tools](https://block4roots.com/tools/virtualstagingtools) | VirtualStaging.tools is an online virtual staging tool for real estate agents and listing photographers. | Yes | free / see site |
+| [VirtualStaging.tools](https://block4roots.com/tools/virtualstagingtools) | VirtualStaging.tools is an online virtual staging tool for real estate agents and listing photographers. | 3 photos total, watermarked | from $25 |
 | [Voffo.ai](https://block4roots.com/tools/voffoai) | Explore cinematic visuals with Voffo.ai, an AI studio for images and videos. The homepage brings text and reference inputs together with to… | Yes | free / see site |
 | [WorldGen](https://block4roots.com/tools/worldgen) | WorldGen - Text & Image to 3D Scenes in Seconds | Yes | free / see site |
 
@@ -374,10 +374,10 @@ Top 3 picks for this job: [https://block4roots.com/best-ai-tools/video](https://
 | [VideoTextRemover](https://block4roots.com/tools/videotextremover) | Remove hardcoded text, captions and watermarks from videos with AI. Freemium: 30 free seconds/month. | Yes | free / see site |
 | [VideoToFrames](https://block4roots.com/tools/videotoframes) | Extract still images from local video clips at chosen intervals, free in your browser. | Unlimited extractions, no signup | free / see site |
 | [Vidlantern](https://block4roots.com/tools/vidlantern) | Vidlantern turns one photo, or two for a duo, into a short vertical video with sound. Pick a template such as Closer Dance AI or 58th Floor… | Yes | free / see site |
-| [VidNoiseRemover](https://block4roots.com/tools/vidnoiseremover) | Remove background and wind noise from video audio while preserving the original footage. | Yes | free / see site |
+| [VidNoiseRemover](https://block4roots.com/tools/vidnoiseremover) | Remove background and wind noise from video audio while preserving the original footage. | 3 min/file, 50 MB | from $9.9 |
 | [ViewMax AI Video Canvas](https://block4roots.com/tools/viewmax-ai-video-canvas) | A visual canvas where you plan a storyboard, link shots together and generate AI video scenes. | Yes | free / see site |
 | [VisoMaster](https://block4roots.com/tools/visomaster) | Local AI face swap software for Windows with real-time preview, NVIDIA GPU acceleration and private on-device processing. | Yes | free / see site |
-| [Visyo](https://block4roots.com/tools/visyo) | Visyo turns a still photo you have the rights to use into a short kissing video clip, previewed and exported in the browser. | Yes | free / see site |
+| [Visyo](https://block4roots.com/tools/visyo) | Visyo turns a still photo you have the rights to use into a short kissing video clip, previewed and exported in the browser. | First kissing video free | free / see site |
 | [VN Video Editor](https://block4roots.com/tools/vn-video-editor) | A free phone and computer video editor with auto captions, text-to-speech and templates. | 150+ free templates and 4K export, no watermark; VN doesn't list which features need Pro | from $7.99 |
 | [VoraVid](https://block4roots.com/tools/voravid) | Turns photos into TikTok-style dance, kiss, hug, and meme videos; also text-to-video and image-to-video. | Yes | free / see site |
 | [VORAvideo](https://block4roots.com/tools/voravideo) | AI Video Generator: Create Professional Videos in 3 Minutes | Yes | from $19.99 |
@@ -461,17 +461,17 @@ Top 3 picks for this job: [https://block4roots.com/best-ai-tools/design](https:/
 | [RAUMLENS](https://block4roots.com/tools/raumlens) | Turn a yard photo into a landscape concept plus a planting plan matched to your climate, sunlight and maintenance goals. | Yes | free / see site |
 | [San Xuan Tang · AI Feng Shui Floor Plan…](https://block4roots.com/tools/sanxuantangaifengshuifloorplan) | Upload a floor plan for a room-by-room AI feng shui report based on Xuan Kong Flying Stars, Ba Zhai and Form School, with annotated plan. F… | 1 free home + 1 free shop report | free / see site |
 | [SciDraw AI](https://block4roots.com/tools/scidrawai) | AI scientific figure & illustration maker for research and teaching. | 10 signup credits + 5 free credits daily | from $20 |
+| [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai961) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | 10 signup credits + 5 credits/day | from $20 |
 | [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai355) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | 10 sign-up credits + 5 daily credits | from $20 |
-| [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai738) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | 10 signup credits + 5 daily credits | from $20 |
 | [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai49) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | Yes | free / see site |
 | [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai521) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | 10 signup credits + 5 daily credits | from $20 |
-| [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai961) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | 10 signup credits + 5 credits/day | from $20 |
+| [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai738) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | 10 signup credits + 5 daily credits | from $20 |
 | [SciDraw AI 中文官网](https://block4roots.com/tools/scidrawai971) | 中文教程、模板与 SciDraw AI 工具入口，面向科研绘图与数据可视化。 | Yes | free / see site |
 | [Spaceora](https://block4roots.com/tools/spaceora) | AI home design with real furniture and climate-matched plants. | Yes | free / see site |
 | [SVGMaker](https://block4roots.com/tools/svgmaker) | Generate editable SVGs from text or trace images in your browser. | Yes | free / see site |
 | [Text Animation](https://block4roots.com/tools/textanimation) | Animate words online and export your design as a GIF, MP4 or PNG. | 720p, 15 s; small corner mark on GIF/MP4 | free / see site |
-| [VSDX.app](https://block4roots.com/tools/vsdxapp) | Open, edit and save .vsdx and .vsd files natively on macOS, with AI that drafts diagrams from one sentence. | Yes | free / see site |
 | [VSDX.app](https://block4roots.com/tools/vsdxapp483) | Open, edit and save .vsdx and .vsd files natively on macOS, with AI that drafts diagrams from one sentence. | Yes | free / see site |
+| [VSDX.app](https://block4roots.com/tools/vsdxapp) | Open, edit and save .vsdx and .vsd files natively on macOS, with AI that drafts diagrams from one sentence. | Yes | free / see site |
 
 ## Grow on social
 
