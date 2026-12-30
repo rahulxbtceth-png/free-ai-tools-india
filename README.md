@@ -1,8 +1,8 @@
 # Free AI tools for Indians (2026)
 
-A hand-checked list of **462 AI tools with a real free plan**, with free limits and paid prices in ₹ where the maker shows them. Every free plan and price is checked on the tool's own site.
+A hand-checked list of **463 AI tools with a real free plan**, with free limits and paid prices in ₹ where the maker shows them. Every free plan and price is checked on the tool's own site.
 
-Updated automatically every day from [Block4Roots](https://block4roots.com), a beginner-first AI tool finder. Last update: **29 Dec 2026**.
+Updated automatically every day from [Block4Roots](https://block4roots.com), a beginner-first AI tool finder. Last update: **30 Dec 2026**.
 
 - Not sure which one to pick? Tell [Block4Roots](https://block4roots.com) the job ("make a thumbnail", "summarise my notes") and get the top 3 tools for it.
 - Hindi users: see [AI tools in Hindi](https://block4roots.com/ai-tools-in-hindi).
@@ -18,7 +18,7 @@ Legend: 🇮🇳 = works in Hindi. Prices change often, so always confirm on the
 - [Learn and exam prep](#learn-and-exam-prep) (30)
 - [Make images](#make-images) (95)
 - [Make and edit video](#make-and-edit-video) (110)
-- [Voice and music](#voice-and-music) (40)
+- [Voice and music](#voice-and-music) (41)
 - [Design and slides](#design-and-slides) (26)
 - [Grow on social](#grow-on-social) (15)
 - [Notes and productivity](#notes-and-productivity) (24)
@@ -413,6 +413,7 @@ Top 3 picks for this job: [https://block4roots.com/best-ai-tools/audio](https://
 | [Luvvoice](https://block4roots.com/tools/luvvoice) | Turns text, PDFs and scripts into spoken audio with 200+ voices in 70+ languages. | Yes | free / see site |
 | [LyricsLab](https://block4roots.com/tools/lyricslab) | Make vocal MP3 songs from your lyrics and use online lyric and audio tools. | Yes | free / see site |
 | [MakeBeat](https://block4roots.com/tools/makebeat) | Free online AI beat maker | Yes | free / see site |
+| [MasterStems](https://block4roots.com/tools/masterstems) | Makes backing tracks, removes vocals, changes song keys and creates AI narration in your browser, plus small extras like PDF to Excel. | Yes | free / see site |
 | [Murf](https://block4roots.com/tools/murf) 🇮🇳 | Text-to-speech and AI voice agents for businesses. | 10 min voice; no downloads | from $29 |
 | [RainSleep](https://block4roots.com/tools/rainsleep) | Turn a short text prompt into instrumental sleep music, spoken bedtime stories, or guided meditations. | 3 free credits for new accounts; 1 credit per request | free / see site |
 | [Remove Background Noise](https://block4roots.com/tools/removebackgroundnoise) | AI noise reduction for audio and video. Preview 30 seconds free, then pay once to clean the full recording and download a clear WAV or MP4. | 30-sec preview; 1/day without sign-in, 3 when signed in | free / see site |
